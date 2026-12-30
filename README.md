@@ -4,6 +4,18 @@ A worktree-aware tmux dev launcher. `twig` manages a single tmux window of
 dev-process panes per project, tied to whichever git worktree is currently
 selected, and switches cleanly between worktrees without leaving tmux.
 
+## Prerequisites
+
+- [Node.js](https://nodejs.org/) `^18.19.0` or `>=20.5.0`
+- [pnpm](https://pnpm.io/) (used to build and globally install twig)
+- [tmux](https://github.com/tmux/tmux)
+- [git](https://git-scm.com/) with worktree support (2.5+; any reasonably
+  recent git has this)
+
+twig shells out to `git` and `tmux` directly, so both need to be on your
+`PATH`. It targets macOS/Linux with a POSIX-ish shell (bash/zsh) in each
+pane; it hasn't been tried on Windows.
+
 ## Install
 
 twig is installed once per machine and used across any number of projects.
