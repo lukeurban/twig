@@ -1,0 +1,32 @@
+# twig project config — see https://github.com/<you>/twig for the full schema.
+# Commit this file; it's shared by every worktree of this project.
+
+layout:
+  max_cols: 3
+
+worktree_dir: ./.worktrees
+
+# global:                      # one-time setup, run once per worktree before the window opens
+#   - cwd: ./api
+#     cmd: pnpm install
+
+# stop:                        # commands to cleanly stop the currently active worktree's processes
+#   - cwd: ./api
+#     cmd: docker compose stop api
+
+# start:                       # commands to bring up the newly selected worktree's processes
+#   - cwd: ./api
+#     cmd: docker compose up -d api
+
+panes:
+  - name: dev2
+    cmd: ls
+  - name: dev
+    cmd: c
+  - name: dev
+    cmd: c
+
+# ready:                       # optional readiness gates; other panes' cmd can chain on these
+#   - name: auth
+#     cwd: ./api
+#     wait: scripts/wait-for-port.sh localhost 3001
